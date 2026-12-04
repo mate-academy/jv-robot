@@ -31,6 +31,8 @@ public class RobotRoute {
                     case RIGHT:
                         robot.stepForward();
                         break;
+                    default:
+                        break;
                 }
             } else if (robot.getX() > toX) {
                 switch (robot.getDirection()) {
@@ -46,6 +48,8 @@ public class RobotRoute {
                     case RIGHT:
                         robot.turnLeft();
                         robot.turnLeft();
+                        break;
+                    default:
                         break;
                 }
             } else {
@@ -69,6 +73,8 @@ public class RobotRoute {
                     case RIGHT:
                         robot.turnLeft();
                         break;
+                    default:
+                        break;
                 }
             } else if (robot.getY() > toY) {
                 switch (robot.getDirection()) {
@@ -84,6 +90,8 @@ public class RobotRoute {
                         break;
                     case RIGHT:
                         robot.turnRight();
+                        break;
+                    default:
                         break;
                 }
             } else {
